@@ -1,7 +1,7 @@
 {
   "name": "javascript-example-storage-factory",
   "version": "1.0.0",
-  "description": "Aplicacao de RAG: ingestao de documentos, busca vetorial e respostas com contexto.",
+  "description": "Factory pattern example: creating storage backends behind a common interface.",
   "author": "Engineering Team <engineering@example.com>",
   "license": "MIT",
   "private": true,
